@@ -1,6 +1,7 @@
 ### Normal commands
  
 Freeshell uses UNIX commands (like any other shell). 
+use `exit` to exit freeshell. 
 
 ### `fs` subcommands
 
